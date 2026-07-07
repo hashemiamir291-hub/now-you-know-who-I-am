@@ -1,0 +1,16 @@
+*{
+    margin:0;
+    padding: 0;
+}
+@font-face {
+    font-family: merchad;
+    src: url(../fonts/Merchad.otf);
+}
+
+.writing{
+    font-family:merchad;
+    color: #00312f;
+    font-size: 180%;
+    margin: auto;
+    margin-left: 2%;
+}
